@@ -1,0 +1,46 @@
+body {
+  font-family: serif, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f6f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+section {
+  padding: 20px 40px;
+  text-align:center;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: darkred;
+  color: white;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: #f4f4f4;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+  background-color: #000;
+}
+
+#theme-toggle {
+  margin-top: 10px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: white;
+  color: #333;
+}
